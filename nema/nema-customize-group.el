@@ -35,7 +35,8 @@ Disabled by default."
   :group 'nema
   :type `(choice
           (const :tag "Don't use" ,nil)
-          (const :tag "emacs-lsp/lsp-mode" lsp-mode)))
+          (const :tag "emacs-lsp/lsp-mode" lsp-mode)
+          (const :tag "eglot" eglot)))
 
 (defcustom nema-mode-line 'smart-mode-line
   "Mode line to use.

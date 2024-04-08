@@ -142,7 +142,13 @@
    ;; ivy intergration
    (use-package lsp-ivy
      :if (eq nema-emacs-completion-engine 'ivy)
-     :commands (lsp-ivy-workspace-symbol))))
+     :commands (lsp-ivy-workspace-symbol)))
+  ('eglot
+   (use-package eglot
+     :hook (prog-mode . eglot-ensure)
+     :config
+     (setq-default eglot-events-buffer-size 0)
+     )))
 
 (provide 'nema-lsp)
 

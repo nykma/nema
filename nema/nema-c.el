@@ -14,7 +14,8 @@
 (use-package ccls
   :if (eq nema-lsp 'lsp-mode)
   :hook ((c-mode c++-mode objc-mode) . (lambda () (require 'ccls) (lsp)))
-  :config (setq ccls-executable "/usr/bin/ccls"))
+  :config ;;(setq ccls-executable "/usr/bin/ccls")
+  )
 
 (provide 'nema-c)
 
