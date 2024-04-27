@@ -147,8 +147,13 @@
    (use-package eglot
      :hook (prog-mode . eglot-ensure)
      :config
-     (setq-default eglot-events-buffer-size 0)
-     )))
+     (setq-default eglot-events-buffer-size 0))
+   (use-package flycheck-eglot
+     :if nema-use-flycheck
+     :after (flycheck eglot)
+     :config
+     (global-flycheck-eglot-mode 1)
+     (add-to-list 'flycheck-checkers 'eglot t))))
 
 (provide 'nema-lsp)
 
