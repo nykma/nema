@@ -144,6 +144,11 @@
       ;; REVIEW See Wilfred/elisp-refs#35. Remove once fixed upstream.
       (defvar read-symbol-positions-list nil)))
 
+;; Dev docs
+(use-package devdocs
+  :bind (("C-h D" . devdocs-lookup))
+  :custom (devdocs-data-dir (expand-file-name ".cache/devdocs" user-emacs-directory)))
+
 ;; Undo tree, why not
 (use-package undo-tree
   :delight

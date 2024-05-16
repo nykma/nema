@@ -78,7 +78,6 @@ Heavily inspired by parcell/emacs.d, prelude and kuanyui/.emacs.d"
 
 ;; misc
 (require 'nema-dired)
-(require 'nema-twitter)
 
 ;; local-defined scripts
 ;; (add-to-list 'load-path "~/.emacs.d/scripts)
