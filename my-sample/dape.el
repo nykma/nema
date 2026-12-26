@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package dape
   ;; To use window configuration like gud (gdb-mi)
   ;; :init

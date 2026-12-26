@@ -1,4 +1,4 @@
-;;; nema-project --- Project management
+;;; nema-project --- Project management  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Settings about projectile"
 ;;; Code:

@@ -1,4 +1,4 @@
-;;; prism --- rainbow-delimiter but in blocks
+;;; prism --- rainbow-delimiter but in blocks  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "rainbow-delimiters but in blocks"
 ;;; Code:

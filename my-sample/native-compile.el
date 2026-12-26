@@ -1,4 +1,4 @@
-;;; native-compile --- native-comp support and helper
+;;; native-compile --- native-comp support and helper  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Configs for native-comp branch"
 ;;; Code:

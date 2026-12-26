@@ -1,4 +1,4 @@
-;;; nema-java --- Java and JVM-based languages config
+;;; nema-java --- Java and JVM-based languages config  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Java and JVM-based languages config"
 ;;; Code:

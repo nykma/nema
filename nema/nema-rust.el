@@ -1,4 +1,4 @@
-;;; nema-rust --- Rust
+;;; nema-rust --- Rust  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Rust enhance tools."
 ;;; Code:

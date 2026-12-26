@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package hnreader
   :commands (hnreader-news
              hnreader-past

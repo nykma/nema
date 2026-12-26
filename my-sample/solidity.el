@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (require 'nema-customize-group)
 
 (use-package solidity-mode

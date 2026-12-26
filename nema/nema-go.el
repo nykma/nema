@@ -1,4 +1,4 @@
-;;; nema-go --- Go modules
+;;; nema-go --- Go modules  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Go modules"
 ;;; Code:

@@ -1,4 +1,4 @@
-;;; nema-c --- C & C++ layer
+;;; nema-c --- C & C++ layer  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "C & C++ layer"
 ;;; Code:

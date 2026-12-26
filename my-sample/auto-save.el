@@ -1,4 +1,4 @@
-;; Auto save buffer immediately focusing-out a window
+;; Auto save buffer immediately focusing-out a window  -*- lexical-binding: t; -*-
 ;; Based on Xah Lee's snippet:
 ;; http://ergoemacs.org/emacs/emacs_auto_save.html
 

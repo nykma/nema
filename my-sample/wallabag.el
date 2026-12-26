@@ -1,4 +1,4 @@
-;; wallabag: self-hosted read-it-later
+;; wallabag: self-hosted read-it-later  -*- lexical-binding: t; -*-
 
 (use-package wallabag
   :quelpa (wallabag.el :fetcher github :repo "chenyanming/wallabag.el")

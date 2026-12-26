@@ -1,4 +1,4 @@
-;;; nema-core --- Core config for nema
+;;; nema-core --- Core config for nema  -*- lexical-binding: t; -*-
 ;;; Commentary:
 
 ;;; Code:

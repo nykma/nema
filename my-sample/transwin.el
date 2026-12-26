@@ -1,4 +1,4 @@
-;; Transparent frame background
+;; Transparent frame background  -*- lexical-binding: t; -*-
 
 (use-package transwin
   :demand t

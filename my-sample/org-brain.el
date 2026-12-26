@@ -1,4 +1,4 @@
-;;; org-brain --- org-brain related config
+;;; org-brain --- org-brain related config  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "org-brain related config"
 ;;; Code:

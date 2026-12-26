@@ -1,4 +1,4 @@
-;;; nema-clojure --- Clojure tools
+;;; nema-clojure --- Clojure tools  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Clojure tools"
 ;;; Code:

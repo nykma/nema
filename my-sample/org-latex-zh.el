@@ -1,4 +1,4 @@
-;; org-mode export settings for Chinese characters
+;; org-mode export settings for Chinese characters  -*- lexical-binding: t; -*-
 
 ;; XeLaTeX config for CJK PDF exporting
 ;; use `Source Han Serif' for main font and `Inziu Iosevka' for monospace font

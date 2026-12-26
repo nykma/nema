@@ -1,4 +1,4 @@
-;;; nema-org --- Org
+;;; nema-org --- Org  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "org-mode enhancement"
 ;;; Code:

@@ -1,4 +1,4 @@
-;;; nema-elixir --- Elixir mode
+;;; nema-elixir --- Elixir mode  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Elixir mode"
 ;;; Code:

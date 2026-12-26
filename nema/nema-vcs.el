@@ -1,4 +1,4 @@
-;;; nema-vcs --- Version control tools
+;;; nema-vcs --- Version control tools  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Version control tools"
 ;;; Code:
@@ -31,15 +31,14 @@
   :after (magit)
   :hook ((magit-mode . turn-on-magit-gitflow)))
 
-(use-package diff-hl
-  :config
-  (fringe-mode)
-  (global-diff-hl-mode)
-  (diff-hl-flydiff-mode)
-
-  (add-hook 'magit-pre-refresh-hook #'diff-hl-magit-pre-refresh)
-  (add-hook 'magit-post-refresh-hook #'diff-hl-magit-post-refresh)
-  (add-hook 'dired-mode-hook #'diff-hl-dired-mode-unless-remote))
+;; (use-package diff-hl
+;;  :config
+;;  (fringe-mode)
+;;  (global-diff-hl-mode)
+;;  (diff-hl-flydiff-mode)
+;;    (add-hook 'magit-pre-refresh-hook #'diff-hl-magit-pre-refresh)
+;;    (add-hook 'magit-post-refresh-hook #'diff-hl-magit-post-refresh)
+;;    (add-hook 'dired-mode-hook #'diff-hl-dired-mode-unless-remote))
 
 (use-package magit-delta
   :delight
@@ -48,6 +47,17 @@
   :config
   (setq magit-delta-delta-args
         '("--max-line-distance" "0.6" "--24-bit-color" "always" "--color-only" "--no-gitconfig")))
+
+(use-package difftastic
+  :if (executable-find "difft")
+  :bind (:map magit-blame-read-only-mode-map
+         ("D" . difftastic-magit-show)
+         ("S" . difftastic-magit-show))
+  :config
+  (eval-after-load 'magit-diff
+    '(transient-append-suffix 'magit-diff '(-1 -1)
+       [("D" "Difftastic diff (dwim)" difftastic-magit-diff)
+        ("S" "Difftastic show" difftastic-magit-show)])))
 
 ;; (use-package blamer
 ;;   :quelpa (blamer :fetcher github :repo "artawower/blamer.el" :files ("*.el" "LICENSE"))

@@ -1,4 +1,4 @@
-;;; symbol-overlay --- Fast highlight keywords
+;;; symbol-overlay --- Fast highlight keywords  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Fast highlight keywords"
 ;;; Code:

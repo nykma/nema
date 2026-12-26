@@ -1,4 +1,4 @@
-;;; nema-snippet --- Snippets
+;;; nema-snippet --- Snippets  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "YASnippet engine and snippets"
 ;;; Code:

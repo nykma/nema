@@ -1,4 +1,4 @@
-;;; nema-lua --- Lua configs
+;;; nema-lua --- Lua configs  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Lua configs"
 ;;; Code:

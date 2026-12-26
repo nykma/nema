@@ -1,4 +1,4 @@
-;;; nema-nix --- Nix configuration file support
+;;; nema-nix --- Nix configuration file support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Nix configuration file support"
 ;;; Code:

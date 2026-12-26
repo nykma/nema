@@ -1,4 +1,4 @@
-;;; org-roam --- Rudimentary Roam replica with Org-mode
+;;; org-roam --- Rudimentary Roam replica with Org-mode  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Rudimentary Roam replica with Org-mode"
 ;;; Code:

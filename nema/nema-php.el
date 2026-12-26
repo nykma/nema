@@ -1,4 +1,4 @@
-;;; nema-php --- PHP mode
+;;; nema-php --- PHP mode  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "PHP packages and configs"
 ;;; Code:

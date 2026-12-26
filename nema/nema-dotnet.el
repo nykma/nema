@@ -1,4 +1,4 @@
-;;; nema-dotnet --- Dotnet environment support
+;;; nema-dotnet --- Dotnet environment support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Dotnet environment support"
 ;;; Code:

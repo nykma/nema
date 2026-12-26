@@ -1,4 +1,4 @@
-;;; gopher --- Gopher client
+;;; gopher --- Gopher client  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Gopher client"
 ;;; Code:

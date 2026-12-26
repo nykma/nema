@@ -1,4 +1,4 @@
-;;; nema-ruby --- RUBY mode
+;;; nema-ruby --- RUBY mode  -*- lexical-binding: t; -*-
 "Ruby packages and settings"
 ;;; Code:
 

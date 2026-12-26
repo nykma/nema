@@ -1,4 +1,4 @@
-;;; org-board --- Archiving website in org
+;;; org-board --- Archiving website in org  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Archiving website in org"
 ;;; Code:

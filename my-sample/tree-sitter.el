@@ -1,4 +1,4 @@
-;;; nema-tree-sitter --- Incremental parsing
+;;; nema-tree-sitter --- Incremental parsing  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Incremental parsing.  Emacs will have internal `treesit' support
 since 29.1.  This script will automaticlly detect current emacs

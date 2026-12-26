@@ -1,4 +1,4 @@
-;;; nema-latex --- LaTeX
+;;; nema-latex --- LaTeX  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "LaTeX enhance tools."
 ;;; Code:

@@ -1,4 +1,4 @@
-;;; telega --- telegram client
+;;; telega --- telegram client  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "telegram client"
 ;;; Code:

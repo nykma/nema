@@ -1,4 +1,4 @@
-;;; nema-python --- PYTHON mode
+;;; nema-python --- PYTHON mode  -*- lexical-binding: t; -*-
 ;;; Code:
 
 (unless nema-lsp

@@ -1,4 +1,4 @@
-;;; nema-helm --- Helm configs
+;;; nema-helm --- Helm configs  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Helm configs"
 ;;; Code:

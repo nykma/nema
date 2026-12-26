@@ -1,4 +1,4 @@
-;;; nema-lsp --- Language Server Protocol settings
+;;; nema-lsp --- Language Server Protocol settings  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Language Server Protocol settings"
 ;;; Code:
@@ -76,7 +76,8 @@
      (setq lsp-ui-doc--buffer-prefix "*lsp-ui-doc-"
            lsp-ui-doc-winum-ignore t
            ;; https://github.com/emacs-lsp/lsp-mode/blob/master/docs/tutorials/how-to-turn-off.md
-           lsp-enable-symbol-highlighting t
+           ;; FIXME https://github.com/emacs-lsp/lsp-mode/issues/3586#issuecomment-1166620517
+           lsp-enable-symbol-highlighting nil
 
            lsp-ui-doc-enable t
            lsp-ui-doc-position 'top

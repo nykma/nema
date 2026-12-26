@@ -1,4 +1,4 @@
-;;; nema-twitter --- Twittering mode
+;;; nema-twitter --- Twittering mode  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Twittering mode"
 ;;; Code:

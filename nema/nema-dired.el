@@ -1,4 +1,4 @@
-;;; nema-dired --- Dired config
+;;; nema-dired --- Dired config  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Dired config"
 ;;; Code:

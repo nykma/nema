@@ -1,4 +1,4 @@
-;;; nema-haskell --- Haskell support
+;;; nema-haskell --- Haskell support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Haskell support"
 ;;; Code:

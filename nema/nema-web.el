@@ -1,4 +1,4 @@
-;;; nema-web --- WEB mode
+;;; nema-web --- WEB mode  -*- lexical-binding: t; -*-
 "Web packages and settings"
 ;;; Code:
 
@@ -12,7 +12,7 @@
 (use-package pug-mode)
 
 (use-package css-mode)
-(use-package scss-mode)
+;; (use-package scss-mode)
 (use-package less-css-mode)
 
 (provide 'nema-web)

@@ -1,4 +1,4 @@
-;;; nema-docker --- Docker and dockerfile settings
+;;; nema-docker --- Docker and dockerfile settings  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Docker and dockerfile settings"
 ;;; Code:

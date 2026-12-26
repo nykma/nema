@@ -1,4 +1,4 @@
-;;; nema-ivy --- Ivy configs
+;;; nema-ivy --- Ivy configs  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Ivy configs"
 ;;; Code:

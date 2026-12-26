@@ -1,4 +1,4 @@
-;;; nema-evil --- Evil settings
+;;; nema-evil --- Evil settings  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Evil settings"
 ;;; Code:

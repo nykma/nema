@@ -1,4 +1,4 @@
-;;; nema-systemd --- systemd toolchain
+;;; nema-systemd --- systemd toolchain  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "systemd toolchain"
 ;;; Code:

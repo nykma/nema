@@ -1,4 +1,4 @@
-;;; nema-swift --- Emacs Swift support
+;;; nema-swift --- Emacs Swift support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Emacs Swift support"
 ;;; Code:

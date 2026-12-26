@@ -1,4 +1,4 @@
-;;; nema-basic --- Must-have plugins and configs
+;;; nema-basic --- Must-have plugins and configs  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Must-have plugins and configs"
 ;;; Code:
@@ -225,6 +225,12 @@
       long-line-threshold 1000
       large-hscroll-threshold 1000
       syntax-wholeline-max 1000)
+
+;; pgtk-related: make kill ring and clipboard work again
+;; (when pgtk-initialized
+;;   (setopt select-enable-clipboard 't
+;;           select-enable-primary nil
+;;           interprogram-cut-function #'gui-select-text))
 
 (provide 'nema-basic)
 ;;; nema-basic.el ends here

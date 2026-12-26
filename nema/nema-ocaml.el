@@ -1,4 +1,4 @@
-;;; nema-ocaml --- OCaml language support
+;;; nema-ocaml --- OCaml language support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "OCaml language support"
 ;;; Code:

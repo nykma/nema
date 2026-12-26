@@ -1,4 +1,4 @@
-;;; bufler-groups --- My bufler group definition
+;;; bufler-groups --- My bufler group definition  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "My bufler group definition"
 ;;; Code:

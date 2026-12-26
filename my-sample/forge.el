@@ -1,4 +1,4 @@
-;;; Forge repo settings
+;;; Forge repo settings  -*- lexical-binding: t; -*-
 
 ;; See also: https://magit.vc/manual/ghub/Forge-Functions-and-Variables.html#Forge-Functions-and-Variables
 

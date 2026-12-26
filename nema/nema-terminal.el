@@ -1,4 +1,4 @@
-;;; nema-terminal --- Terminal config
+;;; nema-terminal --- Terminal config  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Terminal Emulator"
 ;;; Code:

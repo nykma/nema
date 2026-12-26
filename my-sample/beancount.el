@@ -1,4 +1,4 @@
-;;; beancount --- Beancount support
+;;; beancount --- Beancount support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Beancount support"
 ;;; Code:

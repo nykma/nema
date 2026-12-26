@@ -1,4 +1,4 @@
-;;; nema-customize-group --- Customize group settings for NEMa
+;;; nema-customize-group --- Customize group settings for NEMa  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Customize group settings for NEMa"
 ;;; Code:

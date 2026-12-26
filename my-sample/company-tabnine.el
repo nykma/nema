@@ -1,4 +1,4 @@
-;;; company-tabnine --- Tabnine backend for company
+;;; company-tabnine --- Tabnine backend for company  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Tabnine backend for company"
 ;;; Code:

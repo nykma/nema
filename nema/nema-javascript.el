@@ -1,4 +1,4 @@
-;;; nema-javascript --- JS and TS dev tools
+;;; nema-javascript --- JS and TS dev tools  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "JavaScript and TypeScript tools"
 ;;; Code:

@@ -1,4 +1,4 @@
-;;; Sublimity: smooth-scrolling, minimap and distraction-free mode.
+;;; Sublimity: smooth-scrolling, minimap and distraction-free mode.  -*- lexical-binding: t; -*-
 
 (use-package sublimity
   :quelpa (sublimity :fetcher github :repo "zk-phi/sublimity")

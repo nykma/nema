@@ -1,4 +1,4 @@
-;;; nema-restclient --- REST client
+;;; nema-restclient --- REST client  -*- lexical-binding: t; -*-
 ;;; Code:
 
 (use-package restclient

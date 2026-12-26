@@ -1,4 +1,4 @@
-;;; nema-appearance -- Appearance and UI settings
+;;; nema-appearance -- Appearance and UI settings  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Appearance and UI settings"
 ;;; Code:

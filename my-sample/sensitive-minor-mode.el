@@ -1,4 +1,4 @@
-;;; sensitive-minor-mode.el --- Minor mode for sensitive files
+;;; sensitive-minor-mode.el --- Minor mode for sensitive files  -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2010-2013
 

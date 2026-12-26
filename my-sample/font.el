@@ -1,4 +1,4 @@
-;;; font --- Sample font setting
+;;; font --- Sample font setting  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Sample font setting. Copied from https://github.com/DogLooksGood/meomacs/blob/master/laf.org#font-families"
 ;;; Code:

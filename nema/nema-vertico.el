@@ -1,4 +1,4 @@
-;;; nema-vertico --- Better solution for incremental narrowing in Emacs.
+;;; nema-vertico --- Better solution for incremental narrowing in Emacs.  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Better solution for incremental narrowing in Emacs.
 

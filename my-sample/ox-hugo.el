@@ -1,4 +1,4 @@
-;;; ox-hugo --- Org exports to Hugo-compatible markdowns
+;;; ox-hugo --- Org exports to Hugo-compatible markdowns  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Org exports to Hugo-compatible markdowns"
 ;;; Code:

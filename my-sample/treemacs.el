@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package treemacs
   :delight
   :bind (:map global-map

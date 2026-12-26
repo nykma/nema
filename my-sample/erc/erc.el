@@ -1,4 +1,4 @@
-;;; erc --- ERC configs
+;;; erc --- ERC configs  -*- lexical-binding: t; -*-
 ;;; Code:
 
 (use-package erc

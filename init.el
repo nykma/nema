@@ -1,5 +1,4 @@
-;;; nema --- Nayuki's EMAcs distro
-;; -*- lexical-binding: t -*-
+;;; nema --- Nayuki's EMAcs distro  -*- lexical-binding: t; -*-
 ;;; Commentary:
 
 "Nayuki's .emacs.d.

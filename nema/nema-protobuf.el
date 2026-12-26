@@ -1,4 +1,4 @@
-;;; nema-protobuf --- ProtoBuf support
+;;; nema-protobuf --- ProtoBuf support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "ProtoBuf support"
 ;;; Code:

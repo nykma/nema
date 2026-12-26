@@ -1,4 +1,4 @@
-;;; nema-dart --- Dart tools
+;;; nema-dart --- Dart tools  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Dart tools"
 ;;; Code:

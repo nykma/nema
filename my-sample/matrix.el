@@ -1,4 +1,4 @@
-;; ement: a Matrix client
+;; ement: a Matrix client  -*- lexical-binding: t; -*-
 
 (use-package plz
   :quelpa (plz :fetcher github :repo "alphapapa/plz.el"))

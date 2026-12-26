@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package plantuml-mode
   :config
   (require 'ob-plantuml)

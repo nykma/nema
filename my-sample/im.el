@@ -1,4 +1,4 @@
-;;; nema-im --- Input method
+;;; nema-im --- Input method  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Chinese input method configuration 中文输入法配置
 

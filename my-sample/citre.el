@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package citre
   :hook (prog-mode . citre-auto-enable-citre-mode)
   :bind (:map citre-mode-map

@@ -1,4 +1,4 @@
-;;; nema-completion --- Completion
+;;; nema-completion --- Completion  -*- lexical-binding: t; -*-
 ;;; Code:
 ;;; -*- lexical-binding: t -*-
 

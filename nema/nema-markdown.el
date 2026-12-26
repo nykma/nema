@@ -1,4 +1,4 @@
-;;; nema-markdown --- Markdown
+;;; nema-markdown --- Markdown  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "markdown-mode enhancement"
 ;;; Code:

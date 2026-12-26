@@ -1,4 +1,4 @@
-;;; nema-markup --- Markup languages support
+;;; nema-markup --- Markup languages support  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Markup languages support"
 ;;; Code:

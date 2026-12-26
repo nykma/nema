@@ -1,4 +1,4 @@
-;;; password-store --- pass for Emacs
+;;; password-store --- pass for Emacs  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "pass for Emacs"
 ;;; Code:

@@ -1,4 +1,4 @@
-;;; nema-exwm --- EXWM config
+;;; nema-exwm --- EXWM config  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "EXWM config"
 ;;; Code:

@@ -1,4 +1,4 @@
-;;; eal --- Emacs Application Framework
+;;; eal --- Emacs Application Framework  -*- lexical-binding: t; -*-
 ;;; Commentary:
 "Emacs Application Framework. For Linux & X11 user only.
 
